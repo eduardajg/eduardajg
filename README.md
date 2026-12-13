@@ -20,7 +20,7 @@ Estudante de Análise e Desenvolvimento de Sistemas. Atualmente, estou aprofunda
 
 ## Contatos:
 <div>
-https://www.linkedin.com/in/eduarda-gonçalves-1b0785268/
+<a href=https://www.linkedin.com/in/eduarda-gonçalves-1b0785268/
 </div>
 
 
