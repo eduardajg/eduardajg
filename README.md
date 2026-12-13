@@ -4,19 +4,21 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas. Atualmente, estou aprofundando meus conhecimentos em programação, desenvolvendo projetos e buscando oportunidades para aprender, adquirir experiência e crescer profissionalmente na área de tecnologia.
 
+
 ## Tecnologias & Ferramentas
 
-**Em aprendizado:**
-- Python
-- JavaScript
-- HTML
-- CSS
+### Em aprendizado
 
-**Conhecimentos básicos:**
-- Git
-- GitHub
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
 
----
+### Conhecimentos básicos
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
+
 
 *Em busca de novos conhecimentos e oportunidades na área de tecnologia.*
 
