@@ -14,7 +14,7 @@ Estudante de Análise e Desenvolvimento de Sistemas. Atualmente, estou aprofunda
 
 ### Conhecimentos básicos
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/> 
 
 *Em busca de novos conhecimentos e oportunidades na área de tecnologia.*
 
