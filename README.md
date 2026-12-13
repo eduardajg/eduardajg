@@ -16,14 +16,6 @@ Estudante de Análise e Desenvolvimento de Sistemas. Atualmente, estou aprofunda
 - Git
 - GitHub
 
-## Projeto em destaque
-
-### 🎲 Sorteador de Números
-
-Projeto desenvolvido para praticar lógica de programação e JavaScript, permitindo realizar sorteios de números de forma simples e rápida.
-
-[Ver projeto](https://github.com/eduardajg/sorteador-numero)
-
 ---
 
 *Em busca de novos conhecimentos e oportunidades na área de tecnologia.*
